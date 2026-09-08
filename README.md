@@ -1,5 +1,7 @@
 # DIKWP Newborn Music NurtureLab 2026 V1
 
+Created by Yucong Duan (段玉聪).
+
 A standalone, offline-first prototype for newborn music nurture, parent-infant responsive voice interaction, sound safety, hearing-screening awareness, and AI/digital toy governance.
 
 ## Workflow
